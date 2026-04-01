@@ -1,0 +1,13 @@
+v.push_back(10);   // add
+v.pop_back();      // remove last
+v.size();          // size
+v.clear();         // empty vector
+
+for safe access 
+cout << v.at(0); v[0] can crash;
+
+for string {
+    s.length();     // size
+    s.push_back('a');
+    s.pop_back();
+}

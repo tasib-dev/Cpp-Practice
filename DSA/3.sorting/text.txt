@@ -1,0 +1,4 @@
+Linear Search → O(n)
+Binary Search → O(log n)
+Sorting (basic) → O(n²)
+sort fuction → nlogn
